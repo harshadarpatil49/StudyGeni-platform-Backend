@@ -1,7 +1,7 @@
 import express from 'express';
 import connectDB from '../config/db.js';
 import authroutes from '../routes/auth.routes.js';
-import getInforoutes from '../routes/getInfo.routes.js';
+import getInforoutes from '../routes/getinfo.routes.js';
 import uploadFilesRoutes from '../routes/uploadFiles.routes.js';
 import aiRoutes from '../routes/ai.routes.js';
 
@@ -26,4 +26,5 @@ app.use('/api/ai', aiRoutes);
 
 app.listen(port, () => {
   console.log(`Server is running at http://localhost:${port}`);
+
 });
